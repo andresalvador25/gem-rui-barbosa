@@ -1241,18 +1241,6 @@ export default function App() {
         </div>
       )}
 
-      {/* Botão Flutuante de Feedback / Ajude a Melhorar */}
-      <button
-        type="button"
-        onClick={() => setIsFeedbackModalOpen(true)}
-        className="fixed bottom-4 right-4 z-40 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-slate-950 font-black text-xs px-3.5 py-2.5 rounded-full shadow-xl border border-amber-300/40 flex items-center gap-2 transition-transform hover:scale-105 active:scale-95 no-print cursor-pointer"
-        title="Ajude a melhorar o sistema enviando uma sugestão ou relato"
-      >
-        <Sparkles className="w-4 h-4 text-slate-950" />
-        <span className="hidden sm:inline">Ajude a Melhorar</span>
-        <span className="sm:hidden font-extrabold">Feedback</span>
-      </button>
-
       {/* Modal de Feedback do Usuário */}
       <FeedbackModal
         isOpen={isFeedbackModalOpen}
